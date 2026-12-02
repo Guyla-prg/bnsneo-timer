@@ -151,6 +151,13 @@
   ],
   "sengen": [
     {
+      "id": 1796193786196,
+      "nextDay": "水",
+      "nextTime": "14:43",
+      "nextLoc": "力王山脈",
+      "type": "confirmed"
+    },
+    {
       "id": 1796159948935,
       "nextDay": "水",
       "nextTime": "05:19",
