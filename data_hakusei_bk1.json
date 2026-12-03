@@ -2,267 +2,274 @@
   "ritual": [],
   "hakusei": [
     {
-      "id": 1795518777469,
-      "nextDay": "火",
-      "nextTime": "19:09",
-      "nextLoc": "樹林",
-      "type": "confirmed"
-    },
-    {
-      "id": 1795471429894,
-      "nextDay": "火",
-      "nextTime": "05:25",
-      "nextLoc": "樹林",
-      "type": "confirmed"
-    },
-    {
-      "id": 1795432825847,
-      "nextDay": "月",
-      "nextTime": "19:19",
+      "id": 1796249655955,
+      "nextDay": "木",
+      "nextTime": "06:00",
       "nextLoc": "平原",
       "type": "confirmed"
     },
     {
-      "id": 1795416915743,
-      "nextDay": "月",
-      "nextTime": "14:45",
+      "id": 1796245321622,
+      "nextDay": "木",
+      "nextTime": "04:35",
+      "nextLoc": "平原",
+      "type": "confirmed"
+    },
+    {
+      "id": 1796211183808,
+      "nextDay": "水",
+      "nextTime": "19:25",
+      "nextLoc": "平原",
+      "type": "confirmed"
+    },
+    {
+      "id": 1796080368661,
+      "nextDay": "火",
+      "nextTime": "06:56",
       "nextLoc": "樹林",
       "type": "confirmed"
     },
     {
-      "id": 1795410763779,
+      "id": 1796074129941,
+      "nextDay": "火",
+      "nextTime": "05:28",
+      "nextLoc": "樹林",
+      "type": "confirmed"
+    },
+    {
+      "id": 1796073392757,
+      "nextDay": "火",
+      "nextTime": "04:05",
+      "nextLoc": "平原",
+      "type": "confirmed"
+    },
+    {
+      "id": 1796036900085,
       "nextDay": "月",
+      "nextTime": "19:08",
+      "nextLoc": "平原",
+      "type": "confirmed"
+    },
+    {
+      "id": 1796015899229,
+      "nextDay": "月",
+      "nextTime": "13:08",
+      "nextLoc": "平原",
+      "type": "confirmed"
+    },
+    {
+      "id": 1795987394882,
+      "nextDay": "月",
+      "nextTime": "05:18",
+      "nextLoc": "平原",
+      "type": "confirmed"
+    },
+    {
+      "id": 1795934187920,
+      "nextDay": "日",
+      "nextTime": "14:29",
+      "nextLoc": "樹林",
+      "type": "confirmed"
+    },
+    {
+      "id": 1795931975518,
+      "nextDay": "日",
+      "nextTime": "12:59",
+      "nextLoc": "樹林",
+      "type": "confirmed"
+    },
+    {
+      "id": 1795931879926,
+      "nextDay": "日",
+      "nextTime": "11:32",
+      "nextLoc": "平原",
+      "type": "confirmed"
+    },
+    {
+      "id": 1795917901594,
+      "nextDay": "日",
+      "nextTime": "10:02",
+      "nextLoc": "平原",
+      "type": "confirmed"
+    },
+    {
+      "id": 1795913150835,
+      "nextDay": "日",
+      "nextTime": "08:29",
+      "nextLoc": "樹林",
+      "type": "confirmed"
+    },
+    {
+      "id": 1795906694055,
+      "nextDay": "日",
+      "nextTime": "06:57",
+      "nextLoc": "樹林",
+      "type": "confirmed"
+    },
+    {
+      "id": 1795876527199,
+      "nextDay": "土",
+      "nextTime": "20:55",
+      "nextLoc": "平原",
+      "type": "confirmed"
+    },
+    {
+      "id": 1795862572322,
+      "nextDay": "土",
+      "nextTime": "18:00",
+      "nextLoc": "樹林",
+      "type": "confirmed"
+    },
+    {
+      "id": 1795843302088,
+      "nextDay": "土",
+      "nextTime": "13:21",
+      "nextLoc": "樹林",
+      "type": "confirmed"
+    },
+    {
+      "id": 1795842482530,
+      "nextDay": "土",
+      "nextTime": "11:40",
+      "nextLoc": "樹林",
+      "type": "confirmed"
+    },
+    {
+      "id": 1795778760376,
+      "nextDay": "金",
+      "nextTime": "19:24",
+      "nextLoc": "樹林",
+      "type": "confirmed"
+    },
+    {
+      "id": 1795736547443,
+      "nextDay": "金",
+      "nextTime": "07:42",
+      "nextLoc": "平原",
+      "type": "confirmed"
+    },
+    {
+      "id": 1795652670694,
+      "nextDay": "木",
+      "nextTime": "08:24",
+      "nextLoc": "平原",
+      "type": "confirmed"
+    },
+    {
+      "id": 1795647712995,
+      "nextDay": "木",
+      "nextTime": "06:50",
+      "nextLoc": "樹林",
+      "type": "confirmed"
+    },
+    {
+      "id": 1795585538979,
+      "nextDay": "水",
       "nextTime": "13:10",
       "nextLoc": "樹林",
-      "type": "confirmed"
-    },
-    {
-      "id": 1795399761246,
-      "nextDay": "月",
-      "nextTime": "10:08",
-      "nextLoc": "樹林",
-      "type": "confirmed"
-    },
-    {
-      "id": 1795383342825,
-      "nextDay": "月",
-      "nextTime": "05:30",
-      "nextLoc": "平原",
-      "type": "confirmed"
-    },
-    {
-      "id": 1795380240693,
-      "nextDay": "月",
-      "nextTime": "03:50",
-      "nextLoc": "樹林",
-      "type": "confirmed"
-    },
-    {
-      "id": 1795351947369,
-      "nextDay": "日",
-      "nextTime": "20:51",
-      "nextLoc": "平原",
-      "type": "confirmed"
-    },
-    {
-      "id": 1795335631228,
-      "nextDay": "日",
-      "nextTime": "16:20",
-      "nextLoc": "平原",
-      "type": "confirmed"
-    },
-    {
-      "id": 1795329806390,
-      "nextDay": "日",
-      "nextTime": "14:42",
-      "nextLoc": "樹林",
-      "type": "confirmed"
-    },
-    {
-      "id": 1795324161681,
-      "nextDay": "日",
-      "nextTime": "13:08",
-      "nextLoc": "樹林",
-      "type": "confirmed"
-    },
-    {
-      "id": 1795319401989,
-      "nextDay": "日",
-      "nextTime": "11:41",
-      "nextLoc": "平原",
-      "type": "confirmed"
-    },
-    {
-      "id": 1795313353558,
-      "nextDay": "日",
-      "nextTime": "10:09",
-      "nextLoc": "平原",
-      "type": "confirmed"
-    },
-    {
-      "id": 1795308098586,
-      "nextDay": "日",
-      "nextTime": "08:39",
-      "nextLoc": "平原",
-      "type": "confirmed"
-    },
-    {
-      "id": 1795303631393,
-      "nextDay": "日",
-      "nextTime": "07:09",
-      "nextLoc": "平原",
-      "type": "confirmed"
-    },
-    {
-      "id": 1795297137650,
-      "nextDay": "日",
-      "nextTime": "05:37",
-      "nextLoc": "平原",
-      "type": "confirmed"
-    },
-    {
-      "id": 1795256574891,
-      "nextDay": "土",
-      "nextTime": "18:19",
-      "nextLoc": "樹林",
-      "type": "confirmed"
-    },
-    {
-      "id": 1795252775688,
-      "nextDay": "土",
-      "nextTime": "16:47",
-      "nextLoc": "樹林",
-      "type": "confirmed"
-    },
-    {
-      "id": 1795240040405,
-      "nextDay": "土",
-      "nextTime": "13:47",
-      "nextLoc": "樹林",
-      "type": "confirmed"
-    },
-    {
-      "id": 1795234931967,
-      "nextDay": "土",
-      "nextTime": "12:21",
-      "nextLoc": "平原",
-      "type": "confirmed"
-    },
-    {
-      "id": 1795218691276,
-      "nextDay": "土",
-      "nextTime": "07:42",
-      "nextLoc": "樹林",
-      "type": "confirmed"
-    },
-    {
-      "id": 1795213827092,
-      "nextDay": "土",
-      "nextTime": "06:15",
-      "nextLoc": "樹林",
-      "type": "confirmed"
-    },
-    {
-      "id": 1795163236780,
-      "nextDay": "金",
-      "nextTime": "16:26",
-      "nextLoc": "平原",
-      "type": "confirmed"
-    },
-    {
-      "id": 1795125551100,
-      "nextDay": "金",
-      "nextTime": "05:58",
-      "nextLoc": "樹林",
-      "type": "confirmed"
-    },
-    {
-      "id": 1795125397744,
-      "nextDay": "金",
-      "nextTime": "04:28",
-      "nextLoc": "平原",
-      "type": "confirmed"
-    },
-    {
-      "id": 1795044762719,
-      "nextDay": "木",
-      "nextTime": "06:19",
-      "nextLoc": "平原",
-      "type": "confirmed"
-    },
-    {
-      "id": 1795034438263,
-      "nextDay": "木",
-      "nextTime": "04:04",
-      "nextLoc": "平原",
-      "type": "confirmed"
-    },
-    {
-      "id": 1795034432065,
-      "nextDay": "木",
-      "nextTime": "02:35",
-      "nextLoc": "平原",
-      "type": "confirmed"
-    },
-    {
-      "id": 1795006706369,
-      "nextDay": "水",
-      "nextTime": "20:52",
-      "nextLoc": "平原",
-      "type": "confirmed"
-    },
-    {
-      "id": 1795000835192,
-      "nextDay": "水",
-      "nextTime": "19:18",
-      "nextLoc": "平原",
-      "type": "confirmed"
-    },
-    {
-      "id": 1794978939853,
-      "nextDay": "水",
-      "nextTime": "13:12",
-      "nextLoc": "平原",
       "type": "confirmed"
     }
   ],
   "sengen": [
     {
-      "id": 1795583124753,
-      "nextDay": "水",
-      "nextTime": "13:05",
+      "id": 1796253108869,
+      "nextDay": "木",
+      "nextTime": "07:11",
+      "nextLoc": "力王山脈",
+      "type": "confirmed"
+    },
+    {
+      "id": 1796247450492,
+      "nextDay": "木",
+      "nextTime": "05:37",
+      "nextLoc": "力王山脈",
+      "type": "confirmed"
+    },
+    {
+      "id": 1796241788336,
+      "nextDay": "木",
+      "nextTime": "04:03",
+      "nextLoc": "力王山脈",
+      "type": "confirmed"
+    },
+    {
+      "id": 1796236687125,
+      "nextDay": "木",
+      "nextTime": "02:38",
       "nextLoc": "武神荒野",
       "type": "confirmed"
     },
     {
-      "id": 1795578472515,
+      "id": 1796230987425,
+      "nextDay": "木",
+      "nextTime": "01:03",
+      "nextLoc": "武神荒野",
+      "type": "confirmed"
+    },
+    {
+      "id": 1796226907432,
       "nextDay": "水",
-      "nextTime": "11:32",
+      "nextTime": "23:55",
+      "nextLoc": "知性森林",
+      "type": "confirmed"
+    },
+    {
+      "id": 1796221205380,
+      "nextDay": "水",
+      "nextTime": "22:20",
+      "nextLoc": "知性森林",
+      "type": "confirmed"
+    },
+    {
+      "id": 1796215865785,
+      "nextDay": "水",
+      "nextTime": "20:51",
+      "nextLoc": "武神荒野",
+      "type": "confirmed"
+    },
+    {
+      "id": 1796210406778,
+      "nextDay": "水",
+      "nextTime": "19:20",
+      "nextLoc": "力王山脈",
+      "type": "confirmed"
+    },
+    {
+      "id": 1796204818863,
+      "nextDay": "水",
+      "nextTime": "17:46",
+      "nextLoc": "知性森林",
+      "type": "confirmed"
+    },
+    {
+      "id": 1796199424689,
+      "nextDay": "水",
+      "nextTime": "16:17",
+      "nextLoc": "知性森林",
+      "type": "confirmed"
+    },
+    {
+      "id": 1796193995767,
+      "nextDay": "水",
+      "nextTime": "14:43",
       "nextLoc": "力王山脈",
       "type": "confirmed"
     }
   ],
   "notices": [
     {
+      "id": 1795682949147,
+      "date": "2026/11/26",
+      "title": "暇なときに読んでみてください！",
+      "url": "https://mypage.syosetu.com/mypage/novellist/userid/3039931/",
+      "password": "1111"
+    },
+    {
       "id": 1795578291804,
       "date": "2026/11/25",
       "title": "冬季訓練（毎日カゴ100消化イベント）",
       "url": "https://tw.ncsoft.com/event/bns/neo/261125_wintertraining/event.aspx",
       "password": "1"
-    },
-    {
-      "id": 1795531616558,
-      "date": "2026/11/24",
-      "title": "いいねぇ！",
-      "url": "https://youtu.be/V8Hr6S_uzCw?si=_kuXi0P_0erV-GFh",
-      "password": "1111"
-    },
-    {
-      "id": 1795531261185,
-      "date": "2026/11/24",
-      "title": "URLチェッカー作りました！",
-      "url": "https://cobaltcraft.booth.pm/items/9213798",
-      "password": "1111"
     }
   ]
 }
