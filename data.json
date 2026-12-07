@@ -128,7 +128,15 @@
       "type": "confirmed"
     }
   ],
-  "sengen": [],
+  "sengen": [
+    {
+      "id": 1796624525662,
+      "nextDay": "月",
+      "nextTime": "14:22",
+      "nextLoc": "武神荒野",
+      "type": "confirmed"
+    }
+  ],
   "notices": [
     {
       "id": 1795682949147,
