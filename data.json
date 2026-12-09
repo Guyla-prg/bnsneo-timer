@@ -179,62 +179,6 @@
       "type": "confirmed"
     },
     {
-      "id": 1796760488289,
-      "nextDay": "水",
-      "nextTime": "04:08",
-      "nextLoc": "武神荒野",
-      "type": "confirmed"
-    },
-    {
-      "id": 1796756285223,
-      "nextDay": "水",
-      "nextTime": "02:58",
-      "nextLoc": "武神荒野",
-      "type": "confirmed"
-    },
-    {
-      "id": 1796750707428,
-      "nextDay": "水",
-      "nextTime": "01:25",
-      "nextLoc": "知性森林",
-      "type": "confirmed"
-    },
-    {
-      "id": 1796745607346,
-      "nextDay": "水",
-      "nextTime": "00:00",
-      "nextLoc": "武神荒野",
-      "type": "confirmed"
-    },
-    {
-      "id": 1796740926705,
-      "nextDay": "火",
-      "nextTime": "22:42",
-      "nextLoc": "知性森林",
-      "type": "confirmed"
-    },
-    {
-      "id": 1796735525347,
-      "nextDay": "火",
-      "nextTime": "21:12",
-      "nextLoc": "武神荒野",
-      "type": "confirmed"
-    },
-    {
-      "id": 1796730305405,
-      "nextDay": "火",
-      "nextTime": "19:45",
-      "nextLoc": "力王山脈",
-      "type": "confirmed"
-    },
-    {
-      "id": 1796724848027,
-      "nextDay": "火",
-      "nextTime": "18:14",
-      "nextLoc": "知性森林",
-      "type": "confirmed"
-    },
-    {
       "id": 1796719325706,
       "nextDay": "火",
       "nextTime": "16:42",
