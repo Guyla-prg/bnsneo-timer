@@ -3,6 +3,13 @@
   "hakusei": [],
   "sengen": [
     {
+      "id": 1796831166834,
+      "nextDay": "水",
+      "nextTime": "23:46",
+      "nextLoc": "力王山脈",
+      "type": "confirmed"
+    },
+    {
       "id": 1796825709394,
       "nextDay": "水",
       "nextTime": "22:15",
