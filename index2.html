@@ -87,8 +87,7 @@
     .notice-item { background: #262626; border: 1px solid #383838; border-radius: 5px; padding: 5px 8px; margin-bottom: 5px; }
     .notice-item:last-child { margin-bottom: 0; }
     .notice-row1 { display: flex; justify-content: space-between; align-items: flex-start; gap: 6px; }
-    .notice-title-wrap { font-size: 12px; color: #fff; white-space: normal; word-break: break-word; overflow-wrap: anywhere; line-height: 1.4; flex: 1; cursor: pointer; }
-    .notice-title-wrap:hover { color: #00ffcc; text-decoration: underline; }
+    .notice-title-wrap { font-size: 12px; color: #fff; white-space: normal; word-break: break-word; overflow-wrap: anywhere; line-height: 1.4; flex: 1; }
     .notice-date { color: #00ffcc; font-weight: bold; margin-right: 4px; font-size: 11px; }
     .notice-btns { display: flex; gap: 4px; flex-shrink: 0; margin-top: 1px; }
     .btn-notice-edit { background: #455a64; color: #fff; border: none; border-radius: 3px; padding: 1px 6px; font-size: 10px; cursor: pointer; height: 20px; }
@@ -141,14 +140,6 @@
     .no-data { text-align: center; color: #888; font-size: 12px; padding: 10px 0; }
     .modal-form-field { margin-bottom: 8px; }
     .modal-form-field label { display: block; font-size: 11px; color: #ccc; margin-bottom: 3px; }
-
-    /* お知らせ詳細モーダル内テキスト */
-    .notice-detail-body { overflow-y: auto; max-height: 60vh; font-size: 13px; line-height: 1.5; }
-    .notice-detail-date { font-size: 11px; color: #00ffcc; font-weight: bold; margin-bottom: 4px; }
-    .notice-detail-text { background: #262626; border: 1px solid #383838; border-radius: 5px; padding: 8px 10px; white-space: pre-wrap; word-break: break-all; color: #fff; margin-bottom: 8px; }
-    .notice-detail-link-box { background: #262626; border: 1px solid #383838; border-radius: 5px; padding: 6px 10px; font-size: 12px; word-break: break-all; }
-    .notice-detail-link-box a { color: #64b5f6; text-decoration: underline; }
-    .notice-detail-link-box a:hover { color: #bbdefb; }
   </style>
 </head>
 <body>
@@ -380,24 +371,6 @@
         <button class="modal-close" onclick="closeModal()">閉じる</button>
       </div>
       <div id="modalListContainer"></div>
-    </div>
-  </div>
-
-  <!-- お知らせ全文・リンク詳細表示用モーダル画面 -->
-  <div id="noticeDetailModalOverlay" class="modal-overlay" onclick="if(event.target===this) closeNoticeDetailModal()">
-    <div class="modal-content">
-      <div class="modal-header">
-        <div class="modal-title">お知らせ詳細</div>
-        <button class="modal-close" onclick="closeNoticeDetailModal()">閉じる</button>
-      </div>
-      <div class="notice-detail-body">
-        <div id="noticeDetailDate" class="notice-detail-date"></div>
-        <div id="noticeDetailText" class="notice-detail-text"></div>
-        <div id="noticeDetailLinkWrap" class="notice-detail-link-box" style="display:none;">
-          <div style="font-size:10px; color:#aaa; margin-bottom:2px;">参考リンク：</div>
-          <a id="noticeDetailLink" href="#" target="_blank" rel="noopener noreferrer"></a>
-        </div>
-      </div>
     </div>
   </div>
 
@@ -719,32 +692,6 @@
       });
     }
 
-    function openNoticeDetailModal(id) {
-      const item = (store.notices || []).find(n => n.id === id);
-      if (!item) return;
-
-      document.getElementById('noticeDetailDate').innerText = `投稿日：${item.date || ''}`;
-      document.getElementById('noticeDetailText').innerText = item.title || '';
-
-      const linkWrap = document.getElementById('noticeDetailLinkWrap');
-      const linkEl = document.getElementById('noticeDetailLink');
-      if (item.url && item.url.trim() !== '') {
-        linkEl.href = item.url;
-        linkEl.innerText = item.url;
-        linkWrap.style.display = 'block';
-      } else {
-        linkEl.href = '#';
-        linkEl.innerText = '';
-        linkWrap.style.display = 'none';
-      }
-
-      document.getElementById('noticeDetailModalOverlay').style.display = 'flex';
-    }
-
-    function closeNoticeDetailModal() {
-      document.getElementById('noticeDetailModalOverlay').style.display = 'none';
-    }
-
     function openNoticeModal(editItem = null) {
       if (editItem) {
         editingNoticeId = editItem.id;
@@ -898,7 +845,7 @@
         html += `
           <div class="notice-item">
             <div class="notice-row1">
-              <div class="notice-title-wrap" onclick="openNoticeDetailModal(${item.id})" title="クリックで全文表示">
+              <div class="notice-title-wrap">
                 <span class="notice-date">[${safeDate}]</span>${safeTitle}
               </div>
               <div class="notice-btns">
