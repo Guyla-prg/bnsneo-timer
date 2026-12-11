@@ -49,17 +49,51 @@
     .checkbox-container { display: flex; align-items: center; justify-content: center; gap: 6px; margin-bottom: 8px; background: #222; padding: 6px; border-radius: 6px; }
     .checkbox-container input { width: auto; height: auto; margin: 0; }
 
+    /* カテゴリ切り替えタブ */
+    .tab-bar { display: flex; gap: 4px; margin-bottom: 0; }
+    .tab-btn {
+      flex: 1;
+      background: #181818;
+      color: #888;
+      border: 1px solid #333;
+      border-bottom: 1px solid #00ffcc;
+      border-radius: 8px 8px 0 0;
+      padding: 7px 4px;
+      font-size: 13px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.15s, color 0.15s;
+    }
+    .tab-btn:hover { background: #242424; color: #ddd; }
+    .tab-btn.active {
+      background: #1e1e1e;
+      color: #ffeb3b;
+      border-color: #00ffcc;
+      border-bottom: 1px solid #1e1e1e;
+      position: relative;
+      z-index: 2;
+    }
+    .tab-panel {
+      display: none;
+      border-radius: 0 0 8px 8px;
+      border-color: #00ffcc;
+      margin-top: -1px;
+      position: relative;
+      z-index: 1;
+    }
+    .tab-panel.active { display: block; }
+
     /* お知らせエリア専用スタイル */
     .notice-item { background: #262626; border: 1px solid #383838; border-radius: 5px; padding: 5px 8px; margin-bottom: 5px; }
     .notice-item:last-child { margin-bottom: 0; }
-    .notice-row1 { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
-    .notice-title-wrap { font-size: 12px; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; flex: 1; cursor: pointer; }
+    .notice-row1 { display: flex; justify-content: space-between; align-items: flex-start; gap: 6px; }
+    .notice-title-wrap { font-size: 12px; color: #fff; white-space: normal; word-break: break-word; overflow-wrap: anywhere; line-height: 1.4; flex: 1; cursor: pointer; }
     .notice-title-wrap:hover { color: #00ffcc; text-decoration: underline; }
     .notice-date { color: #00ffcc; font-weight: bold; margin-right: 4px; font-size: 11px; }
-    .notice-btns { display: flex; gap: 4px; flex-shrink: 0; }
+    .notice-btns { display: flex; gap: 4px; flex-shrink: 0; margin-top: 1px; }
     .btn-notice-edit { background: #455a64; color: #fff; border: none; border-radius: 3px; padding: 1px 6px; font-size: 10px; cursor: pointer; height: 20px; }
     .btn-notice-del { background: #c62828; color: #fff; border: none; border-radius: 3px; padding: 1px 6px; font-size: 10px; cursor: pointer; height: 20px; }
-    .notice-row2 { font-size: 11px; margin-top: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: #90caf9; }
+    .notice-row2 { font-size: 11px; margin-top: 3px; white-space: normal; word-break: break-all; line-height: 1.35; color: #90caf9; }
     .notice-row2 a { color: #64b5f6; text-decoration: underline; }
     .notice-row2 a:hover { color: #bbdefb; }
 
@@ -82,14 +116,28 @@
     .modal-title { font-size: 14px; font-weight: bold; color: #00ffcc; }
     .modal-close { background: #444; border: none; color: #fff; border-radius: 4px; padding: 2px 10px; cursor: pointer; font-size: 12px; width: auto; height: 26px; }
     
-    #modalListContainer {
-      overflow-y: auto;
-      max-height: 60vh;
+    /* リスト表示用モーダル（タブ上端〜お知らせ下端に固定） */
+    #modalOverlay { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); z-index: 1000; }
+    #modalOverlay .modal-content {
+      position: fixed;
+      max-width: none;
+      max-height: none;
+      margin: 0;
+      border-color: #00ffcc;
     }
 
-    .modal-list-item { display: flex; justify-content: space-between; align-items: center; background: #2a2a2a; padding: 6px 8px; border-radius: 4px; margin-bottom: 6px; font-size: 12px; }
-    .modal-list-item .item-info { display: flex; gap: 8px; align-items: center; }
-    .btn-delete-single { background: #d32f2f; color: #fff; border: none; border-radius: 3px; padding: 2px 8px; font-size: 11px; cursor: pointer; width: auto; height: 24px; }
+    #modalListContainer {
+      flex: 1;
+      min-height: 0;
+      overflow-y: auto;
+    }
+
+    .modal-list-item { display: flex; justify-content: space-between; align-items: center; gap: 8px; background: #2a2a2a; padding: 6px 8px; border-radius: 4px; margin-bottom: 6px; font-size: 12px; }
+    .modal-list-item:last-child { margin-bottom: 0; }
+    .modal-list-item .item-info { display: grid; grid-template-columns: 72px 1fr auto; gap: 6px; align-items: center; flex: 1; min-width: 0; }
+    .modal-list-item .item-time { font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .modal-list-item .item-loc { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .btn-delete-single { background: #d32f2f; color: #fff; border: none; border-radius: 3px; padding: 2px 8px; font-size: 11px; cursor: pointer; width: auto; height: 24px; flex-shrink: 0; }
     .no-data { text-align: center; color: #888; font-size: 12px; padding: 10px 0; }
     .modal-form-field { margin-bottom: 8px; }
     .modal-form-field label { display: block; font-size: 11px; color: #ccc; margin-bottom: 3px; }
@@ -122,8 +170,15 @@
     <label for="wbNotice" style="margin:0; font-size:12px; color:#e0e0e0;">WB通知 (平日 21:00 / 週末 15:00, 21:00 [台湾時間])</label>
   </div>
 
+  <!-- カテゴリ切り替えタブ -->
+  <div class="tab-bar" role="tablist">
+    <button type="button" class="tab-btn" id="tab-btn-ritual" role="tab" aria-selected="false" onclick="switchTab('ritual')">儀式</button>
+    <button type="button" class="tab-btn" id="tab-btn-hakusei" role="tab" aria-selected="false" onclick="switchTab('hakusei')">白青FB</button>
+    <button type="button" class="tab-btn" id="tab-btn-sengen" role="tab" aria-selected="false" onclick="switchTab('sengen')">仙幻FB</button>
+  </div>
+
   <!-- 儀式エリア -->
-  <div class="card" id="card-ritual">
+  <div class="card tab-panel" id="card-ritual">
     <div class="card-header">
       <div class="card-title">儀式</div>
       <button class="btn-list-open" onclick="openModal('ritual')">リスト</button>
@@ -186,7 +241,7 @@
   </div>
 
   <!-- 白青FBエリア -->
-  <div class="card" id="card-hakusei">
+  <div class="card tab-panel" id="card-hakusei">
     <div class="card-header">
       <div class="card-title">白青FB</div>
       <button class="btn-list-open" onclick="openModal('hakusei')">リスト</button>
@@ -242,7 +297,7 @@
   </div>
 
   <!-- 仙幻FBエリア -->
-  <div class="card" id="card-sengen">
+  <div class="card tab-panel" id="card-sengen">
     <div class="card-header">
       <div class="card-title">仙幻FB</div>
       <button class="btn-list-open" onclick="openModal('sengen')">リスト</button>
@@ -300,10 +355,10 @@
 
   <button class="btn-reset" onclick="resetAllData()">すべての登録データを一括クリア</button>
 
-  <!-- お知らせエリア（最新3件固定表示） -->
+  <!-- お知らせエリア（最新5件固定表示） -->
   <div class="card" id="card-notices">
     <div class="card-header">
-      <div class="card-title">お知らせ（最新3件）</div>
+      <div class="card-title">お知らせ（最新5件）</div>
       <button class="btn-list-open" onclick="openNoticeModal()">＋追加</button>
     </div>
     <div id="noticeListContainer">
@@ -318,7 +373,7 @@
   </div>
 
   <!-- リスト表示用モーダル画面 -->
-  <div id="modalOverlay" class="modal-overlay">
+  <div id="modalOverlay" class="modal-overlay" onclick="if(event.target===this) closeModal()">
     <div class="modal-content">
       <div class="modal-header">
         <div id="modalTitle" class="modal-title">登録データリスト</div>
@@ -393,11 +448,50 @@
       owner: 'Guyla-prg',
       repo: 'bnsneo-timer',
       path: 'data.json',
-      tkParts: ['ghp_', 'agd1aaoDng8n0B03', 'eMYvV0VWQy5S7y19PIS8']
+      tkParts: ['ghp_', 'D6C4e6WHjXSMIiKQ', 'bI9Dxhc952Si8k4UUIEO']
     };
 
     const dayMap = { '日': 0, '月': 1, '火': 2, '水': 3, '木': 4, '金': 5, '土': 6 };
     const revDayMap = ['日', '月', '火', '水', '木', '金', '土'];
+    const VALID_TABS = ['ritual', 'hakusei', 'sengen'];
+    const ACTIVE_TAB_KEY = 'active_boss_tab';
+    const MAX_NOTICES = 5;
+
+    function switchTab(category, save = true) {
+      const target = VALID_TABS.includes(category) ? category : 'ritual';
+      VALID_TABS.forEach(cat => {
+        const btn = document.getElementById(`tab-btn-${cat}`);
+        const panel = document.getElementById(`card-${cat}`);
+        const isActive = (cat === target);
+        if (btn) {
+          btn.classList.toggle('active', isActive);
+          btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
+        }
+        if (panel) {
+          panel.classList.toggle('active', isActive);
+        }
+      });
+      if (save) {
+        try {
+          localStorage.setItem(ACTIVE_TAB_KEY, target);
+        } catch (e) {
+          console.warn('Failed to save active tab:', e);
+        }
+      }
+    }
+
+    function restoreActiveTab() {
+      let saved = 'ritual';
+      try {
+        const stored = localStorage.getItem(ACTIVE_TAB_KEY);
+        if (VALID_TABS.includes(stored)) {
+          saved = stored;
+        }
+      } catch (e) {
+        console.warn('Failed to load active tab:', e);
+      }
+      switchTab(saved, false);
+    }
     
     let store = {
       ritual: [],
@@ -713,8 +807,8 @@
       }
 
       store.notices.sort((a, b) => b.id - a.id);
-      if (store.notices.length > 3) {
-        store.notices = store.notices.slice(0, 3);
+      if (store.notices.length > MAX_NOTICES) {
+        store.notices = store.notices.slice(0, MAX_NOTICES);
       }
 
       localStorage.setItem('list_notices', JSON.stringify(store.notices));
@@ -785,7 +879,7 @@
 
     function renderNotices() {
       const container = document.getElementById('noticeListContainer');
-      const list = (store.notices || []).slice(0, 3);
+      const list = (store.notices || []).slice(0, MAX_NOTICES);
 
       if (list.length === 0) {
         container.innerHTML = '<div class="no-data">お知らせはありません</div>';
@@ -817,6 +911,7 @@
         `;
       });
       container.innerHTML = html;
+      positionListModal();
     }
     // --- お知らせ機能ロジックここまで ---
 
@@ -885,12 +980,37 @@
       syncToGitHub();
     }
 
+    function positionListModal() {
+      const overlay = document.getElementById('modalOverlay');
+      if (!overlay || overlay.style.display === 'none' || !overlay.style.display) return;
+      const content = overlay.querySelector('.modal-content');
+      const tabBar = document.querySelector('.tab-bar');
+      const noticesCard = document.getElementById('card-notices');
+      if (!content || !tabBar || !noticesCard) return;
+
+      const tabRect = tabBar.getBoundingClientRect();
+      const noticeRect = noticesCard.getBoundingClientRect();
+
+      const top = Math.max(8, Math.round(tabRect.top));
+      const bottom = Math.min(window.innerHeight - 8, Math.round(noticeRect.bottom));
+      const height = Math.max(180, bottom - top);
+
+      content.style.top = `${top}px`;
+      content.style.left = `${Math.round(tabRect.left)}px`;
+      content.style.width = `${Math.round(tabRect.width)}px`;
+      content.style.height = `${height}px`;
+    }
+
     function openModal(category) {
       currentModalCategory = category;
       const labels = { ritual: '儀式', hakusei: '白青FB', sengen: '仙幻FB' };
       document.getElementById('modalTitle').innerText = `${labels[category]} 登録リスト`;
       renderModalList(category);
-      document.getElementById('modalOverlay').style.display = 'flex';
+      const overlay = document.getElementById('modalOverlay');
+      overlay.style.display = 'block';
+      positionListModal();
+      const listContainer = document.getElementById('modalListContainer');
+      if (listContainer) listContainer.scrollTop = 0;
     }
 
     function closeModal() {
@@ -914,8 +1034,8 @@
         html += `
           <div class="modal-list-item">
             <div class="item-info">
-              <span>(${item.nextDay}) ${item.nextTime}</span>
-              <span>【${item.nextLoc}】</span>
+              <span class="item-time">(${item.nextDay}) ${item.nextTime}</span>
+              <span class="item-loc">【${item.nextLoc}】</span>
               <span class="${badgeClass}">${badgeLabel}</span>
             </div>
             <button class="btn-delete-single" onclick="deleteItem('${category}', ${item.id})">削除</button>
@@ -1097,7 +1217,7 @@
             });
 
             if (parsedData.notices && Array.isArray(parsedData.notices)) {
-              store.notices = parsedData.notices.slice(0, 3);
+              store.notices = parsedData.notices.slice(0, MAX_NOTICES);
               localStorage.setItem('list_notices', JSON.stringify(store.notices));
             }
             renderNotices();
@@ -1109,6 +1229,7 @@
     }
 
     window.addEventListener('DOMContentLoaded', () => {
+      restoreActiveTab();
       fetchGitHubData();
       setInterval(fetchGitHubData, 15000);
 
@@ -1117,6 +1238,9 @@
           submitNoticeAuth();
         }
       });
+
+      window.addEventListener('resize', positionListModal);
+      window.addEventListener('scroll', positionListModal, { passive: true });
     });
 
     setInterval(() => {
