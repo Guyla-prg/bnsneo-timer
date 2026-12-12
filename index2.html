@@ -84,14 +84,15 @@
     .tab-panel.active { display: block; }
 
     /* お知らせエリア専用スタイル */
-    .notice-item { background: #262626; border: 1px solid #383838; border-radius: 5px; padding: 5px 8px; margin-bottom: 5px; }
+    .notice-item { display: flex; align-items: stretch; gap: 6px; background: #262626; border: 1px solid #383838; border-radius: 5px; padding: 5px 8px; margin-bottom: 5px; }
     .notice-item:last-child { margin-bottom: 0; }
-    .notice-row1 { display: flex; justify-content: space-between; align-items: flex-start; gap: 6px; }
-    .notice-title-wrap { font-size: 12px; color: #fff; white-space: normal; word-break: break-word; overflow-wrap: anywhere; line-height: 1.4; flex: 1; }
+    .notice-body { flex: 1; min-width: 0; }
+    .notice-title-wrap { font-size: 12px; color: #fff; white-space: normal; word-break: break-word; overflow-wrap: anywhere; line-height: 1.4; }
     .notice-date { color: #00ffcc; font-weight: bold; margin-right: 4px; font-size: 11px; }
-    .notice-btns { display: flex; gap: 4px; flex-shrink: 0; margin-top: 1px; }
-    .btn-notice-edit { background: #455a64; color: #fff; border: none; border-radius: 3px; padding: 1px 6px; font-size: 10px; cursor: pointer; height: 20px; }
-    .btn-notice-del { background: #c62828; color: #fff; border: none; border-radius: 3px; padding: 1px 6px; font-size: 10px; cursor: pointer; height: 20px; }
+    .notice-btns { display: flex; flex-direction: column; justify-content: space-between; gap: 4px; flex-shrink: 0; }
+    .btn-notice-edit, .btn-notice-del { width: 22px; height: 20px; padding: 0; font-size: 10px; line-height: 1; display: flex; align-items: center; justify-content: center; color: #fff; border: none; border-radius: 3px; cursor: pointer; }
+    .btn-notice-edit { background: #455a64; }
+    .btn-notice-del { background: #c62828; }
     .notice-row2 { font-size: 11px; margin-top: 3px; white-space: normal; word-break: break-all; line-height: 1.35; color: #90caf9; }
     .notice-row2 a { color: #64b5f6; text-decoration: underline; }
     .notice-row2 a:hover { color: #bbdefb; }
@@ -844,16 +845,16 @@
 
         html += `
           <div class="notice-item">
-            <div class="notice-row1">
+            <div class="notice-body">
               <div class="notice-title-wrap">
                 <span class="notice-date">[${safeDate}]</span>${safeTitle}
               </div>
-              <div class="notice-btns">
-                <button class="btn-notice-edit" onclick="requestEditNotice(${item.id})">編集</button>
-                <button class="btn-notice-del" onclick="requestDeleteNotice(${item.id})">削除</button>
-              </div>
+              <div class="notice-row2">${urlHtml}</div>
             </div>
-            <div class="notice-row2">${urlHtml}</div>
+            <div class="notice-btns">
+              <button class="btn-notice-edit" title="編集" onclick="requestEditNotice(${item.id})">編</button>
+              <button class="btn-notice-del" title="削除" onclick="requestDeleteNotice(${item.id})">削</button>
+            </div>
           </div>
         `;
       });
