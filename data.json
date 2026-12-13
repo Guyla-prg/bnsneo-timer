@@ -172,6 +172,13 @@
   ],
   "sengen": [
     {
+      "id": 1797154324776,
+      "nextDay": "日",
+      "nextTime": "17:32",
+      "nextLoc": "知性森林",
+      "type": "confirmed"
+    },
+    {
       "id": 1797148686143,
       "nextDay": "日",
       "nextTime": "15:58",
