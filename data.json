@@ -219,7 +219,15 @@
       "type": "confirmed"
     }
   ],
-  "sengen": [],
+  "sengen": [
+    {
+      "id": 1797421184720,
+      "nextDay": "水",
+      "nextTime": "18:05",
+      "nextLoc": "知性森林",
+      "type": "confirmed"
+    }
+  ],
   "notices": [
     {
       "id": 1795682949147,
