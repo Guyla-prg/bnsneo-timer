@@ -1,6 +1,14 @@
 {
   "ritual": [],
-  "hakusei": [],
+  "hakusei": [
+    {
+      "id": 1798060540603,
+      "nextDay": "木",
+      "nextTime": "04:27",
+      "nextLoc": "樹林",
+      "type": "confirmed"
+    }
+  ],
   "sengen": [
     {
       "id": 1798057745558,
