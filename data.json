@@ -2,6 +2,13 @@
   "ritual": [],
   "hakusei": [
     {
+      "id": 1798149504596,
+      "nextDay": "金",
+      "nextTime": "05:58",
+      "nextLoc": "樹林",
+      "type": "confirmed"
+    },
+    {
       "id": 1798147366815,
       "nextDay": "金",
       "nextTime": "04:30",
