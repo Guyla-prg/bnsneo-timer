@@ -74,6 +74,13 @@
   ],
   "sengen": [
     {
+      "id": 1798252328685,
+      "nextDay": "土",
+      "nextTime": "10:32",
+      "nextLoc": "武神荒野",
+      "type": "confirmed"
+    },
+    {
       "id": 1798247112624,
       "nextDay": "土",
       "nextTime": "09:05",
