@@ -2,6 +2,13 @@
   "ritual": [],
   "hakusei": [
     {
+      "id": 1798407257750,
+      "nextDay": "月",
+      "nextTime": "05:28",
+      "nextLoc": "平原",
+      "type": "confirmed"
+    },
+    {
       "id": 1798396573146,
       "nextDay": "月",
       "nextTime": "02:31",
@@ -115,13 +122,6 @@
     }
   ],
   "sengen": [
-    {
-      "id": 1798407247285,
-      "nextDay": "月",
-      "nextTime": "05:34",
-      "nextLoc": "武神荒野",
-      "type": "confirmed"
-    },
     {
       "id": 1798402149104,
       "nextDay": "月",
