@@ -170,7 +170,15 @@
       "type": "confirmed"
     }
   ],
-  "sengen": [],
+  "sengen": [
+    {
+      "id": 1798609060586,
+      "nextDay": "水",
+      "nextTime": "13:35",
+      "nextLoc": "力王山脈",
+      "type": "confirmed"
+    }
+  ],
   "notices": [
     {
       "id": 1798084532808,
